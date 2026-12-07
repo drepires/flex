@@ -1,0 +1,166 @@
+@import url(reset.css);
+*,*::before,*::after{
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    line-height: 1.5;
+    color: black;
+}
+.conteiner{
+    display: flex;
+    justify-content: space-around;
+    /* align-items: center; */
+    flex-direction: row;
+}
+.cards{
+    display:flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+.card{
+    flex: 1 1 250px;
+}
+/*--------exercicio-------*/
+.topo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 72px;
+    padding: 0 24px;
+    background-color: #1e3a5f;
+}
+.logo{
+    color: white;
+    font-size: 1.25rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+.menu{
+    display: flex;
+    gap: 24px;
+}
+.menu a{
+color: white;
+text-decoration: none;
+}
+
+.menu a:hover{
+    text-decoration: underline;
+}
+/*--------exercicio 2 ---------------*/
+.tela{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #eee;
+}
+.login{
+width: 320px;
+display: flex;
+justify-content: center;
+gap: 12px;
+flex-direction: column;
+padding: 24px;
+background: #1e3a5f;
+border-radius: 8px;
+box-shadow: 0 4px 16px #eee
+
+}
+.login h1{
+    font-size: 1.5rem;
+}
+.login label{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+.login input{
+    padding: 8px;
+    border: 1px solid #dce1e7;
+    border-radius: 4px;
+}
+.login button{
+    padding: 10px;
+    border: 0;
+    border-radius: 4px;
+    background: #3587f3;
+    color: #eee;
+    font-weight: bold;
+    cursor: pointer;
+
+}
+.login button:hover{
+    background: #222;
+}
+
+/*exercicio3*/
+.cards{
+    display:flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    padding: 24px;
+}
+.card{
+    flex: 1 1 250px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 20px;
+    background: #fa0707;
+    border: 1px solid #747474;
+    border-radius: 8px;
+}
+.card h2{
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+.botao{
+    margin-top: auto;
+    align-self: flex-start;
+    padding: 8px 16px;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+}
+/*exercicio4*/
+.pagina{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+.cabecalho{
+    padding: 16px 24px;
+    background: #1e3a5f;
+    color: #fff;
+}
+.corpo{
+    display: flex;
+    flex: 1; 
+    
+
+}
+.lateral{
+    flex: 0 0 240px;
+    background: #747474;
+}
+.conteudo{
+    flex: 1;
+    padding: 16px 240px;
+    background: #fff;
+
+}
+.rodape{
+    padding: 16px 24px;
+    background: #333;
+    color: #fff;
+}
+@media(max-width: 768px){
+    .corpo{
+        flex-direction: column;
+    }
+    .lateral{
+        flex: none;
+    }
+}
